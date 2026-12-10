@@ -1,3 +1,7 @@
+# A variable is a name used to store data in a computer program.
+
+# Think of a variable as a container that holds information.
+
 # string variable
 name ="abhi" 
 # integer variable
