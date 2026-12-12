@@ -35,3 +35,8 @@ print(f"b: {b}, type: {type(b)}")
 print(f"c: {c}, type: {type(c)}")
 print(f"d: {d}, type: {type(d)}")
 print(f"e: {e}, type: {type(e)}")
+
+#ans 4
+temperature_celsius = float(input("Enter temperature in Celsius: "))
+temperature_fahrenheit = (temperature_celsius * 9/5) + 32
+print(f"Temperature in Fahrenheit: {temperature_fahrenheit}")
