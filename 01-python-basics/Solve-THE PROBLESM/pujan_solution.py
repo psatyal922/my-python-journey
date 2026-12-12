@@ -23,3 +23,15 @@ print(f"Division: {division}")
 print(f"Floor Division: {floor_division}")
 print(f"Modulus: {modulus}")
 print(f"Exponentiation: {exponentiation}")
+
+#ans 3
+a=12
+b=5.5
+c= True
+d= "Hello, World!"
+e= 0
+print(f"a: {a}, type: {type(a)}")
+print(f"b: {b}, type: {type(b)}")
+print(f"c: {c}, type: {type(c)}")
+print(f"d: {d}, type: {type(d)}")
+print(f"e: {e}, type: {type(e)}")
