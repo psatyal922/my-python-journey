@@ -51,3 +51,13 @@ else:
     perimeter = 2 * (length + width)
     print(f"Area of rectangle: {area}")
     print(f"Perimeter of rectangle: {perimeter}")
+
+#ans 6
+DOB=input("Enter your date of birth (YYYY-MM-DD): ")
+from datetime import datetime, date
+birth_date = datetime.strptime(DOB, "%Y-%m-%d").date()
+today = date.today()
+age = today.year - birth_date.year - (today.month < birth_date.month)
+if (age>= 18):
+    print("You are eligible to vote.")
+print(f"Your age is: {age}")
