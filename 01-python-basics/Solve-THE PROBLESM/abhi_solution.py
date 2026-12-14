@@ -383,6 +383,39 @@ else:
 # and reverse its digits using a loop. Also calculate
 #  the sum of its digits.
 
+number = int(input("Enter a number: "))
+
+temp = abs(number)
+reverse = 0
+digit_sum = 0
+
+while temp > 0:
+    digit = temp % 10
+
+    reverse = (reverse * 10) + digit
+    digit_sum += digit
+
+    temp = temp // 10
+
+if number < 0:
+    reverse = -reverse
+
+print("Reversed number:", reverse)
+print("Sum of digits:", digit_sum)
+
 # 20. **Fibonacci Sequence:** Accept the number
 #  of terms and generate the Fibonacci 
 # sequence using a loop.
+
+terms = int(input("Enter the number of terms: "))
+
+first = 0
+second = 1
+
+for i in range(terms):
+    print(first, end=" ")
+
+    next_number = first + second
+
+    first = second
+    second = next_number
