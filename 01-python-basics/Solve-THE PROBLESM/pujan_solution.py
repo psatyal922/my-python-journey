@@ -216,3 +216,14 @@ if word == word[::-1]:
     print(f"{word} is a palindrome.")
 else:
     print(f"{word} is not a palindrome.")
+
+
+#18. Accept a number and determine whether it is prime. Display an appropriate message.
+number = int(input("Enter a number: "))
+if number > 1:
+    for i in range(2, int(number ** 0.5) + 1):
+        if number % i == 0:
+            print(f"{number} is not a prime number.")
+            break
+    else:
+        print(f"{number} is a prime number.")
