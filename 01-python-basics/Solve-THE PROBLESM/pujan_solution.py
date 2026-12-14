@@ -206,3 +206,13 @@ print(f"Digits: {digits}")
 print(f"Spaces: {spaces}")
 print(f"Special Characters: {special_characters}")
 
+
+#17. Accept a word and determine whether it is a palindrome. Ignore uppercase and lowercase differences.
+word = input("Enter a word: ")
+# Convert the word to lowercase for case-insensitive comparison     
+word = word.lower()
+# Check if the word is equal to its reverse
+if word == word[::-1]:
+    print(f"{word} is a palindrome.")
+else:
+    print(f"{word} is not a palindrome.")
