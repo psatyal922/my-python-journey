@@ -136,6 +136,26 @@ print("Reversed:", full_name[::-1])
 #  name, price, and quantity. Calculate the total 
 # amount and display a formatted bill.
 
+# Accept user inputs
+product_name = input("Enter product name: ")
+price = float(input("Enter product price: "))
+quantity = int(input("Enter quantity: "))
+
+# Calculate total
+total_amount = price * quantity
+
+# Display shopping bill
+print("\n========== SHOPPING BILL ==========")
+print("Product Name:", product_name)
+print("Price       : ₹", price)
+print("Quantity    :", quantity)
+print("----------------------------------")
+print("Total Amount: ₹", total_amount)
+print("==================================")
+
+
+
+
 # 10. **Number Comparison:** Accept 
 # three numbers and identify the largest, smallest, 
 # and whether any numbers are equal.
