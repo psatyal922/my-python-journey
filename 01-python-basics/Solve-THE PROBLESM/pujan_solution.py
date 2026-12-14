@@ -227,3 +227,20 @@ if number > 1:
             break
     else:
         print(f"{number} is a prime number.")
+
+
+#19. Accept an integer and reverse its digits using a loop. Also calculate the sum of its digits.
+num = int(input("Enter an integer: "))
+original_num = num
+reversed_num = 0
+digit_sum = 0
+
+while num > 0:
+    digit = num % 10
+    reversed_num = reversed_num * 10 + digit
+    digit_sum += digit
+    num //= 10
+
+print(f"Original number: {original_num}")
+print(f"Reversed number: {reversed_num}")
+print(f"Sum of digits: {digit_sum}")
