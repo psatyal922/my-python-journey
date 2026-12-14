@@ -275,14 +275,19 @@ for i in range(1, 11):
     result = number * i
     print(number, "x", i, "=", result)
 
-
-
-
-
-
 # 14. **Sum of Natural Numbers:** Accept a 
 # positive integer and calculate the sum of all natural 
 # numbers from 1 up to that number.
+
+number = int(input("Enter a number: "))
+
+total = 0
+
+for i in range(1, number + 1):
+    total = total + i
+
+print("Sum:", total)
+
 
 # 15. **Factorial Calculator:** Accept 
 # a number and calculate its factorial using a loop.
