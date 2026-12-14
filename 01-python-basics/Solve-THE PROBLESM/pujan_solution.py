@@ -244,3 +244,12 @@ while num > 0:
 print(f"Original number: {original_num}")
 print(f"Reversed number: {reversed_num}")
 print(f"Sum of digits: {digit_sum}")
+
+
+#20. Accept the number of terms and generate the Fibonacci sequence using a loop.
+n = int(input("Enter the number of terms: "))
+a, b = 0, 1
+print("Fibonacci sequence:")
+for _ in range(n):
+    print(a)
+    a, b = b, a + b
