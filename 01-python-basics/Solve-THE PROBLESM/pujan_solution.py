@@ -106,3 +106,38 @@ if (x == y == z):
 else:
     print(f"The largest number is: {largest}")
     print(f"The smallest number is: {smallest}")
+
+
+#intermediate questions
+
+#11.Accept marks for five subjects. Calculate total marks, average, percentage, and grade based on the percentage. Also check whether the student has passed all subjects.
+subject1 = float(input("Enter marks for subject 1: "))
+subject2 = float(input("Enter marks for subject 2: "))
+subject3 = float(input("Enter marks for subject 3: "))
+subject4 = float(input("Enter marks for subject 4: "))
+subject5 = float(input("Enter marks for subject 5: "))
+
+total_marks = subject1 + subject2 + subject3 + subject4 + subject5
+average_marks = total_marks / 5
+percentage = (total_marks / 500) * 100
+
+if percentage >= 90:
+    grade = "A+"
+elif percentage >= 80:
+    grade = "A"
+elif percentage >= 70:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
+else:
+    grade = "D"
+
+print(f"Total Marks: {total_marks}")
+print(f"Average Marks: {average_marks}")
+print(f"Percentage: {percentage}")
+print(f"Grade: {grade}")
+
+if subject1 >= 40 and subject2 >= 40 and subject3 >= 40 and subject4 >= 40 and subject5 >= 40:
+    print("The student has passed all subjects.")
+else:
+    print("The student has not passed all subjects.")
