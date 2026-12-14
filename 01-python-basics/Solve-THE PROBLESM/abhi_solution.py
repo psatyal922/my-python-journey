@@ -54,7 +54,12 @@ print("Is Learning:", is_learning, "| Type:", type(is_learning))
 print("Address:", address, "| Type:", type(address))
 
 
-# 4. **Temperature Converter:** Accept temperature in Celsius and convert it into Fahrenheit. Use explicit type conversion for user input.
+# 4. **Temperature Converter:** Accept temperature in Celsius
+#  and convert it into Fahrenheit. Use explicit type conversion for user input.
+temp =int(input("enter temperature in celsious : "))
+
+print ("temperature F : ",(temp*1.8)+32);
+
 
 # 5. **Rectangle Calculator:** Accept the length and width of a rectangle. Calculate its area and perimeter and display the results.
 
