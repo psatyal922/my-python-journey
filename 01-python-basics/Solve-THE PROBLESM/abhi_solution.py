@@ -70,12 +70,37 @@ width = int(input("enter the width: "))
 print("area; ",length*width )
 
 
-# 6. **Age Calculator:** Accept the user's birth year and calculate their approximate age. Display whether they are eligible to vote.
+# 6. **Age Calculator:** Accept the user's birth year and 
+# calculate their approximate age. Display
+#  whether they are eligible to vote.
 
-# 7. **Even or Odd:** Accept an integer and determine whether it is even or odd. Also check whether it is positive, negative, or zero.
+birth_year = int(input("Enter your birth year: "))
 
-# 8. **String Operations:** Accept a full name and display it in uppercase, lowercase, and title case. Also display its length and reversed value.
+age = 2026 - birth_year
 
-# 9. **Shopping Bill:** Accept a product name, price, and quantity. Calculate the total amount and display a formatted bill.
+eligible_vote = False
 
-# 10. **Number Comparison:** Accept three numbers and identify the largest, smallest, and whether any numbers are equal.
+if age >= 18:
+    eligible_vote = True
+
+print("Your age:", age)
+print("Eligible to vote:", eligible_vote)
+
+
+
+
+# 7. **Even or Odd:** Accept an integer and 
+# determine whether it is even or odd. Also
+#  check whether it is positive, negative, or zero.
+
+# 8. **String Operations:** Accept a 
+# full name and display it in uppercase, 
+# lowercase, and title case. Also display its length and reversed value.
+
+# 9. **Shopping Bill:** Accept a product
+#  name, price, and quantity. Calculate the total 
+# amount and display a formatted bill.
+
+# 10. **Number Comparison:** Accept 
+# three numbers and identify the largest, smallest, 
+# and whether any numbers are equal.
