@@ -93,6 +93,22 @@ print("Eligible to vote:", eligible_vote)
 # determine whether it is even or odd. Also
 #  check whether it is positive, negative, or zero.
 
+number = int(input("Enter a number: "))
+
+# Check Even or Odd
+if number % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+# Check Positive, Negative, or Zero
+if number > 0:
+    print("Positive number")
+elif number < 0:
+    print("Negative number")
+else:
+    print("Zero")
+
 # 8. **String Operations:** Accept a 
 # full name and display it in uppercase, 
 # lowercase, and title case. Also display its length and reversed value.
