@@ -1,0 +1,30 @@
+# ## Beginner Level (1–10)
+
+# 1. **Personal Information:** Write a Python program that accepts your name,
+#  age, city, and favourite programming language and displays them in 
+#  a formatted profile.
+name = "abhi"
+city ="kochi"
+favourite_lang ="python"
+
+print("Profile\nName:", name, "\nCity:", city ,"\nFavourite_lang:",favourite_lang)
+
+    
+
+# 2. **Basic Calculator:** Accept two numbers from the user and display their addition, subtraction, multiplication, division, floor division, modulus, and exponentiation results.
+
+# 3. **Data Types:** Create variables using all basic Python data types (`int`, `float`, `str`, `bool`, and `NoneType`). Display their values and data types using `type()`.
+
+# 4. **Temperature Converter:** Accept temperature in Celsius and convert it into Fahrenheit. Use explicit type conversion for user input.
+
+# 5. **Rectangle Calculator:** Accept the length and width of a rectangle. Calculate its area and perimeter and display the results.
+
+# 6. **Age Calculator:** Accept the user's birth year and calculate their approximate age. Display whether they are eligible to vote.
+
+# 7. **Even or Odd:** Accept an integer and determine whether it is even or odd. Also check whether it is positive, negative, or zero.
+
+# 8. **String Operations:** Accept a full name and display it in uppercase, lowercase, and title case. Also display its length and reversed value.
+
+# 9. **Shopping Bill:** Accept a product name, price, and quantity. Calculate the total amount and display a formatted bill.
+
+# 10. **Number Comparison:** Accept three numbers and identify the largest, smallest, and whether any numbers are equal.
