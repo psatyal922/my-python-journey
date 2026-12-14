@@ -292,6 +292,19 @@ print("Sum:", total)
 # 15. **Factorial Calculator:** Accept 
 # a number and calculate its factorial using a loop.
 
+number = int(input("Enter a number: "))
+
+factorial = 1
+
+if number < 0:
+    print("Factorial is not defined for negative numbers")
+
+else:
+    for i in range(1, number + 1):
+        factorial = factorial * i
+
+    print("Factorial:", factorial)
+
 # 16. **Vowel and Consonant Counter:**
 #  Accept a sentence and count the total vowels, 
 # consonants, digits, spaces, and special characters.
