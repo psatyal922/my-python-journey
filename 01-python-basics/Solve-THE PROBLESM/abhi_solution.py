@@ -11,7 +11,21 @@ print("Profile\nName:", name, "\nCity:", city ,"\nFavourite_lang:",favourite_lan
 
     
 
-# 2. **Basic Calculator:** Accept two numbers from the user and display their addition, subtraction, multiplication, division, floor division, modulus, and exponentiation results.
+# 2. **Basic Calculator:** Accept two numbers from 
+# the user and display their addition, subtraction, multiplication, 
+# division, floor division, modulus, and exponentiation results.
+
+numb_1 =int(input("enter number 1"));
+
+numb_2 = int(input("input number 2"));
+
+print("sum:",numb_1+ numb_2);
+print("subtract:",numb_1 - numb_2);
+print("multiplay:",numb_1*numb_2);
+print("devision:",numb_1/numb_2);
+print("floordivision:",numb_1//numb_2);
+print("modulus:",numb_1%numb_2);
+print("exponent:",numb_1**numb_2);
 
 # 3. **Data Types:** Create variables using all basic Python data types (`int`, `float`, `str`, `bool`, and `NoneType`). Display their values and data types using `type()`.
 
