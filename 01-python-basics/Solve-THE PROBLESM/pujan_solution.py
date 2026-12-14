@@ -74,3 +74,16 @@ elif number < 0:
     print(f"{number} is negative.")
 else:
     print(f"{number} is zero.")
+
+#ans 8
+x = str(input("Enter a string: "))
+uppercase_string = x.upper()
+lowercase_string = x.lower()
+titlecase_string = x.title()
+length_of_string = len(x)
+reverse_string = x[::-1]
+print(f"Uppercase: {uppercase_string}")
+print(f"Lowercase: {lowercase_string}")
+print(f"Titlecase: {titlecase_string}")
+print(f"Length: {length_of_string}")
+print(f"Reverse: {reverse_string}")
