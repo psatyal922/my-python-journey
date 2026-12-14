@@ -168,3 +168,13 @@ else:
     for i in range(1, n + 1):
         total += i
     print(f"The sum of all natural numbers from 1 to {n} is: {total}")
+
+#15. Accept a number and calculate its factorial using a loop.
+n = int(input("enter a number: "))
+if n == 0:
+    print("The factorial of 0 is 1.")
+else:
+    factorial = 1
+    for i in range(1, n + 1):
+        factorial *= i
+    print(f"The factorial of {n} is: {factorial}")
