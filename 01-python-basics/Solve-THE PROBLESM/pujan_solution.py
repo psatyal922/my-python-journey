@@ -151,3 +151,10 @@ if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
     print(year, "is a leap year.")
 else:
     print(year, "is not a leap year.")
+
+#13.Accept a number and print its multiplication table from 1 to 10 using a loop.
+number = int(input("Enter a number: "))
+
+print(f"Multiplication table for {number}:")
+for i in range(1, 11):
+    print(f"{number} x {i} = {number * i}")
