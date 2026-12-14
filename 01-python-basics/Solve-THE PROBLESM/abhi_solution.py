@@ -345,6 +345,18 @@ print("Special Characters:", special_characters)
 # word and determine whether it is a palindrome. 
 # Ignore uppercase and lowercase differences.
 
+word = input("Enter a word: ")
+
+word = word.lower()
+
+reverse_word = word[::-1]
+
+if word == reverse_word:
+    print("It is a Palindrome")
+
+else:
+    print("It is not a Palindrome")
+
 # 18. **Prime Number Checker:** Accept a
 #  number and determine whether it is prime. 
 # Display an appropriate message.
