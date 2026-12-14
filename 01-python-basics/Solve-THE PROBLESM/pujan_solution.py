@@ -61,3 +61,16 @@ age = today.year - birth_date.year - (today.month < birth_date.month)
 if (age>= 18):
     print("You are eligible to vote.")
 print(f"Your age is: {age}")
+
+#ans 7
+number = int(input("Enter a number: "))
+if number % 2 == 0:
+    print(f"{number} is even.")
+else:
+    print(f"{number} is odd.")  
+if number > 0:
+    print(f"{number} is positive.")
+elif number < 0:
+    print(f"{number} is negative.")
+else:
+    print(f"{number} is zero.")
