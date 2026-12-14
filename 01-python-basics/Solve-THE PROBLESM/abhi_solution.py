@@ -190,3 +190,102 @@ else:
 print("Largest number:", largest)
 print("Smallest number:", smallest)
 
+## Intermediate Level (11–20)
+
+# 11. **Student Grade Calculator:** Accept marks for five subjects.
+#  Calculate total marks, average, percentage, 
+# and grade based on the percentage. Also check whether 
+# the student has passed all subjects.
+
+
+# Student Grade Calculator
+
+mark1 = int(input("Enter subject 1 marks: "))
+mark2 = int(input("Enter subject 2 marks: "))
+mark3 = int(input("Enter subject 3 marks: "))
+mark4 = int(input("Enter subject 4 marks: "))
+mark5 = int(input("Enter subject 5 marks: "))
+
+# Calculate total
+total = mark1 + mark2 + mark3 + mark4 + mark5
+
+# Calculate average
+average = total / 5
+
+# Calculate percentage
+percentage = (total / 500) * 100
+
+# Calculate grade
+if percentage >= 90:
+    grade = "A+"
+elif percentage >= 80:
+    grade = "A"
+elif percentage >= 70:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
+elif percentage >= 50:
+    grade = "D"
+else:
+    grade = "F"
+
+# Check pass or fail (minimum 35 in each subject)
+if (mark1 >= 35 and mark2 >= 35 and mark3 >= 35
+    and mark4 >= 35 and mark5 >= 35):
+    result = "Passed"
+else:
+    result = "Failed"
+
+# Display results
+print("\n----- STUDENT RESULT -----")
+print("Total Marks:", total, "/ 500")
+print("Average:", average)
+print("Percentage:", percentage, "%")
+print("Grade:", grade)
+print("Result:", result)
+
+
+
+
+
+
+
+
+
+
+
+
+# 12. **Leap Year Checker:** Accept a year and 
+# determine whether it is a leap year using conditional 
+# statements and logical operators.
+
+# 13. **Multiplication Table:** 
+# Accept a number and print its multiplication table 
+# from 1 to 10 using a loop.
+
+# 14. **Sum of Natural Numbers:** Accept a 
+# positive integer and calculate the sum of all natural 
+# numbers from 1 up to that number.
+
+# 15. **Factorial Calculator:** Accept 
+# a number and calculate its factorial using a loop.
+
+# 16. **Vowel and Consonant Counter:**
+#  Accept a sentence and count the total vowels, 
+# consonants, digits, spaces, and special characters.
+
+# 17. **Palindrome Checker:** Accept a 
+# word and determine whether it is a palindrome. 
+# Ignore uppercase and lowercase differences.
+
+# 18. **Prime Number Checker:** Accept a
+#  number and determine whether it is prime. 
+# Display an appropriate message.
+
+# 19. **Number Reversal:** Accept an integer 
+# and reverse its digits using a loop. Also calculate
+#  the sum of its digits.
+
+# 20. **Fibonacci Sequence:** Accept the number
+#  of terms and generate the Fibonacci 
+# sequence using a loop.
