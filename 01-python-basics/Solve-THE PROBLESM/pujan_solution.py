@@ -94,3 +94,15 @@ product_price = float(input("Enter product price: "))
 product_quantity = int(input("Enter product quantity: "))
 total_cost = product_price * product_quantity
 print(f"Product Name: {product_name} and Total Cost: {total_cost}")
+
+#ans 10
+x = int(input("Enter a number: "))
+y = int(input("Enter another number: "))
+z = int(input("Enter a third number: "))
+largest = max(x, y, z)
+smallest = min(x, y, z)
+if (x == y == z):
+    print("All three numbers are equal.")
+else:
+    print(f"The largest number is: {largest}")
+    print(f"The smallest number is: {smallest}")
