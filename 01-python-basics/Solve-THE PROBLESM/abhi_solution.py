@@ -245,19 +245,24 @@ print("Grade:", grade)
 print("Result:", result)
 
 
-
-
-
-
-
-
-
-
-
-
 # 12. **Leap Year Checker:** Accept a year and 
 # determine whether it is a leap year using conditional 
 # statements and logical operators.
+# Leap Year Checker
+
+year = int(input("Enter a year: "))
+
+if year % 400 == 0:
+    print(year, "is a Leap Year")
+
+elif year % 100 == 0:
+    print(year, "is NOT a Leap Year")
+
+elif year % 4 == 0:
+    print(year, "is a Leap Year")
+
+else:
+    print(year, "is NOT a Leap Year")
 
 # 13. **Multiplication Table:** 
 # Accept a number and print its multiplication table 
