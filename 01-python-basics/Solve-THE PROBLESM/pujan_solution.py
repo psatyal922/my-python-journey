@@ -158,3 +158,13 @@ number = int(input("Enter a number: "))
 print(f"Multiplication table for {number}:")
 for i in range(1, 11):
     print(f"{number} x {i} = {number * i}")
+
+#14. Accept a positive integer and calculate the sum of all natural numbers from 1 up to that number.
+n = int(input("Enter a positive integer: "))
+if n < 1:
+    print("Please enter a positive integer.")
+else:
+    total = 0
+    for i in range(1, n + 1):
+        total += i
+    print(f"The sum of all natural numbers from 1 to {n} is: {total}")
