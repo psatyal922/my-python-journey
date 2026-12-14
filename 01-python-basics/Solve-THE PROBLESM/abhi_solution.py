@@ -113,6 +113,25 @@ else:
 # full name and display it in uppercase, 
 # lowercase, and title case. Also display its length and reversed value.
 
+full_name = input("Enter your full name: ")
+
+# Uppercase
+print("Uppercase:", full_name.upper())
+
+# Lowercase
+print("Lowercase:", full_name.lower())
+
+# Title Case
+print("Title Case:", full_name.title())
+
+# Length
+print("Length:", len(full_name))
+
+# Reverse
+print("Reversed:", full_name[::-1])
+
+
+
 # 9. **Shopping Bill:** Accept a product
 #  name, price, and quantity. Calculate the total 
 # amount and display a formatted bill.
