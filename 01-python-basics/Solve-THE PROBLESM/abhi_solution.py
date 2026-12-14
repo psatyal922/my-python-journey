@@ -268,6 +268,18 @@ else:
 # Accept a number and print its multiplication table 
 # from 1 to 10 using a loop.
 
+
+number = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    result = number * i
+    print(number, "x", i, "=", result)
+
+
+
+
+
+
 # 14. **Sum of Natural Numbers:** Accept a 
 # positive integer and calculate the sum of all natural 
 # numbers from 1 up to that number.
