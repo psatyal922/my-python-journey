@@ -159,3 +159,34 @@ print("==================================")
 # 10. **Number Comparison:** Accept 
 # three numbers and identify the largest, smallest, 
 # and whether any numbers are equal.
+
+
+num_1 = float(input("Enter first number: "))
+num_2 = float(input("Enter second number: "))
+num_3 = float(input("Enter third number: "))
+
+# Find the largest number
+if num_1 >= num_2 and num_1 >= num_3:
+    largest = num_1
+elif num_2 >= num_1 and num_2 >= num_3:
+    largest = num_2
+else:
+    largest = num_3
+
+# Find the smallest number
+if num_1 <= num_2 and num_1 <= num_3:
+    smallest = num_1
+elif num_2 <= num_1 and num_2 <= num_3:
+    smallest = num_2
+else:
+    smallest = num_3
+
+# Check whether any numbers are equal
+if num_1 == num_2 or num_2 == num_3 or num_1 == num_3:
+    print("Some numbers are equal!")
+else:
+    print("All numbers are different.")
+
+print("Largest number:", largest)
+print("Smallest number:", smallest)
+
