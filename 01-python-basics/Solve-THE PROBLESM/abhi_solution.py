@@ -61,7 +61,14 @@ temp =int(input("enter temperature in celsious : "))
 print ("temperature F : ",(temp*1.8)+32);
 
 
-# 5. **Rectangle Calculator:** Accept the length and width of a rectangle. Calculate its area and perimeter and display the results.
+# 5. **Rectangle Calculator:** Accept the length and
+#  width of a rectangle. Calculate its area and perimeter 
+# and display the results.
+length = int(input("enter the length : "))
+width = int(input("enter the width: "))
+
+print("area; ",length*width )
+
 
 # 6. **Age Calculator:** Accept the user's birth year and calculate their approximate age. Display whether they are eligible to vote.
 
