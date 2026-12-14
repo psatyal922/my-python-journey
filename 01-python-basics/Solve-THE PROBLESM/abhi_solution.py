@@ -361,6 +361,24 @@ else:
 #  number and determine whether it is prime. 
 # Display an appropriate message.
 
+number = int(input("Enter a number: "))
+
+is_prime = True
+
+if number <= 1:
+    is_prime = False
+
+else:
+    for i in range(2, number):
+        if number % i == 0:
+            is_prime = False
+            break
+
+if is_prime:
+    print(number, "is a Prime Number")
+else:
+    print(number, "is Not a Prime Number")
+
 # 19. **Number Reversal:** Accept an integer 
 # and reverse its digits using a loop. Also calculate
 #  the sum of its digits.
