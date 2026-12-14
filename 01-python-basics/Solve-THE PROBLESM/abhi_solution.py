@@ -27,7 +27,32 @@ print("floordivision:",numb_1//numb_2);
 print("modulus:",numb_1%numb_2);
 print("exponent:",numb_1**numb_2);
 
-# 3. **Data Types:** Create variables using all basic Python data types (`int`, `float`, `str`, `bool`, and `NoneType`). Display their values and data types using `type()`.
+# 3. **Data Types:** Create variables using all basic
+#  Python data types (`int`, `float`, `str`, `bool`, and `NoneType`). 
+# Display their values and data types using `type()`.
+# Integer (int) - Whole numbers
+age = 25
+
+# Float (float) - Decimal numbers
+height = 5.8
+
+# String (str) - Text
+name = "Abhi"
+
+# Boolean (bool) - True or False
+is_learning = True
+
+# NoneType - Represents no value
+address = None
+
+
+# Display values and their data types
+print("Name:", name, "| Type:", type(name))
+print("Age:", age, "| Type:", type(age))
+print("Height:", height, "| Type:", type(height))
+print("Is Learning:", is_learning, "| Type:", type(is_learning))
+print("Address:", address, "| Type:", type(address))
+
 
 # 4. **Temperature Converter:** Accept temperature in Celsius and convert it into Fahrenheit. Use explicit type conversion for user input.
 
