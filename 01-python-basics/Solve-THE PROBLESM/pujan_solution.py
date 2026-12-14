@@ -87,3 +87,10 @@ print(f"Lowercase: {lowercase_string}")
 print(f"Titlecase: {titlecase_string}")
 print(f"Length: {length_of_string}")
 print(f"Reverse: {reverse_string}")
+
+#ans 9
+product_name = str(input("Enter product name: "))
+product_price = float(input("Enter product price: "))
+product_quantity = int(input("Enter product quantity: "))
+total_cost = product_price * product_quantity
+print(f"Product Name: {product_name} and Total Cost: {total_cost}")
