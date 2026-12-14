@@ -141,3 +141,13 @@ if subject1 >= 40 and subject2 >= 40 and subject3 >= 40 and subject4 >= 40 and s
     print("The student has passed all subjects.")
 else:
     print("The student has not passed all subjects.")
+
+
+#12.Accept a year and determine whether it is a leap year using conditional statements and logical operators.
+
+year = int(input("Enter a year: "))
+
+if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+    print(year, "is a leap year.")
+else:
+    print(year, "is not a leap year.")
