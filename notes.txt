@@ -1,3 +1,0 @@
-Python File Handling
-Learning Python.
-Practicing File Operations.
