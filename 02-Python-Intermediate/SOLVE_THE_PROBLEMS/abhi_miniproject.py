@@ -15,82 +15,198 @@
 # 10. Store student information using dictionaries and lists.
 
 # **Expected Output:**
-studentlist=[]
 
-def addstudent(id,age,mark):
+# ==========================================
+# STUDENT MANAGEMENT SYSTEM
+# ==========================================
 
-    newstudent={"id":id,
-                "age":age,
-                "mark":mark}
-    
+studentlist = []
+
+
+# 1. ADD STUDENT
+def addstudent(id, name, age, mark):
+
+    newstudent = {
+        "id": id,
+        "name": name,
+        "age": age,
+        "mark": mark
+    }
+
     studentlist.append(newstudent)
-    print(id,age,mark)
 
+    print("\nStudent added successfully!")
+
+
+# 2. DISPLAY ALL STUDENTS
 def displayall():
+
+    if len(studentlist) == 0:
+        print("\nNo students available")
+        return
+
     for student in studentlist:
-        print("ID:", student["id"])
+
+        print("\nID:", student["id"])
+        print("Name:", student["name"])
         print("Age:", student["age"])
         print("Mark:", student["mark"])
-        print("-------------------")
+        print("------------------------")
 
-def searchstudent(searchid,name):
-    found=False
+
+# 3. SEARCH STUDENT BY NAME
+def searchstudent(name):
+
+    found = False
+
     for student in studentlist:
-            if student["id"]==searchid or student["name"]==name :
-                 print("ID:", student["id"])
-                 print("Age:", student["age"])
-                 print("Mark:", student["mark"])
-                 print("-------------------")
-                 found=True
+
+        if student["name"].lower() == name.lower():
+
+            print("\nStudent Found!")
+            print("ID:", student["id"])
+            print("Name:", student["name"])
+            print("Age:", student["age"])
+            print("Mark:", student["mark"])
+
+            found = True
 
     if not found:
-         print("studnet not found ")
+        print("\nStudent not found")
 
 
+# 4. CALCULATE AVERAGE MARKS
 def calculateaverage():
-     totalmark=0
-     average=0
-     if len(studentlist)!=0:
-        for student in studentlist:
-                  temp=student["mark"]
-                  totalmark=totalmark+temp
 
-        average=totalmark/len(studentlist)
-        print("average mark : " ,average)
+    if len(studentlist) == 0:
+        print("\nNo student data available")
+        return
 
-     else:print("there is studnet data ")
-          
-     
-     
+    totalmark = 0
 
-    
-          
-                  
-    
-                 
-            
+    for student in studentlist:
+
+        totalmark += student["mark"]
+
+    average = totalmark / len(studentlist)
+
+    print("\nAverage Mark:", average)
 
 
+# 5. SORT STUDENTS USING LAMBDA
+def sortstudents():
+
+    if len(studentlist) == 0:
+        print("\nNo students available")
+        return
+
+    sortedstudents = sorted(
+        studentlist,
+        key=lambda student: student["mark"],
+        reverse=True
+    )
+
+    print("\nStudents sorted by marks (Highest to Lowest)")
+
+    for student in sortedstudents:
+
+        print(
+            "Name:", student["name"],
+            "| Mark:", student["mark"]
+        )
 
 
+# 6. USING *ARGS
+def displaymarks(*marks):
+
+    print("\nStudent Marks:")
+
+    for mark in marks:
+        print(mark)
 
 
-print(" ===== Student Management System =====")
+# 7. USING **KWARGS
+def displaydetails(**details):
+
+    print("\nStudent Details:")
+
+    for key, value in details.items():
+        print(key, ":", value)
 
 
+# ==========================================
+# MAIN MENU
+# ==========================================
+
+while True:
+
+    print("\n===== Student Management System =====")
+
+    print("1. Add Student")
+    print("2. Display Students")
+    print("3. Search Student")
+    print("4. Calculate Average Marks")
+    print("5. Sort Students by Marks")
+    print("6. Display Marks (*args)")
+    print("7. Display Details (**kwargs)")
+    print("8. Exit")
+
+    choice = input("\nEnter your choice: ")
 
 
-# ```text
-# ===== Student Management System =====
+    if choice == "1":
 
-# 1. Add Student
-# 2. Display Students
-# 3. Search Student
-# 4. Calculate Average Marks
-# 5. Sort Students by Marks
-# 6. Exit
+        id = int(input("Enter Student ID: "))
+        name = input("Enter Student Name: ")
+        age = int(input("Enter Student Age: "))
+        mark = float(input("Enter Student Mark: "))
 
-# Enter your choice:
-# ```
+        addstudent(id, name, age, mark)
 
-# ---
+
+    elif choice == "2":
+
+        displayall()
+
+
+    elif choice == "3":
+
+        name = input("Enter Student Name to Search: ")
+
+        searchstudent(name)
+
+
+    elif choice == "4":
+
+        calculateaverage()
+
+
+    elif choice == "5":
+
+        sortstudents()
+
+
+    elif choice == "6":
+
+        displaymarks(80, 90, 75, 85)
+
+
+    elif choice == "7":
+
+        displaydetails(
+            name="Abhi",
+            age=22,
+            course="Python",
+            mark=90
+        )
+
+
+    elif choice == "8":
+
+        print("\nThank you for using Student Management System!")
+        break
+
+
+    else:
+
+        print("\nInvalid choice! Please try again.")
