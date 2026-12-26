@@ -57,4 +57,11 @@ for index, value in enumerate(list1):
 nested_list = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 print(nested_list[0])  # Output: [1, 2, 3]
 
-#
+# List methods:
+list1.sort()#sorts in ascending order
+list1.sort(reverse=True)#sorts in descending order
+list1.reverse()#reverses the list
+print(list1.index(3))#returns the index of the first occurrence of the specified value
+print(list1.count(3))#returns the number of occurrences of the specified value
+list1.extend(list2)#adds the elements of list2 to the end of list1
+list1.clear()#removes all elements from the list
